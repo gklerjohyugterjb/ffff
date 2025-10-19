@@ -1,0 +1,20 @@
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\bin\Debug\Saper_vs.exe.config
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\bin\Debug\Saper_vs.exe
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\bin\Debug\Saper_vs.pdb
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.csproj.AssemblyReference.cache
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.Form1.resources
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.Properties.Resources.resources
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.csproj.GenerateResource.cache
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.exe
+C:\Users\User\Documents\c#\Saper_vs\Saper_vs\obj\Debug\Saper_vs.pdb
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\bin\Debug\Saper_vs.exe.config
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\bin\Debug\Saper_vs.exe
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\bin\Debug\Saper_vs.pdb
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.csproj.AssemblyReference.cache
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.Form1.resources
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.Properties.Resources.resources
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.csproj.GenerateResource.cache
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.exe
+C:\Users\User\Documents\шуклин гриша\Saper_vs\Saper_vs\obj\Debug\Saper_vs.pdb
